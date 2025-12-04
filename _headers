@@ -1,0 +1,6 @@
+# 匹配所有 json 文件
+/*.json
+  # 允许任何域名跨域访问 (必填，否则 Web 客户端会报错)
+  Access-Control-Allow-Origin: *
+  # 缓存控制：CDN 缓存 60秒，浏览器缓存 60秒 (根据需求调整)
+  Cache-Control: public, max-age=60, s-maxage=60
