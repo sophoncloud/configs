@@ -1,0 +1,20 @@
+{
+  "endPointsAliveCheck": {
+    "retryIntervalSec": 30,
+    "retryTimes": 3,
+    "retryIntervalRandomBase":10,
+    "epochIntervalSec": 600
+  },
+  "apiEndPoints": [
+    {
+      "name": "cloudflare",
+      "origin": "https://api.newsophon.com",
+      "role": "main"
+    },
+    {
+      "name": "googlecloud",
+      "origin": "https://api.mypeta.io",
+      "role": "backup"
+    }
+  ]
+}
